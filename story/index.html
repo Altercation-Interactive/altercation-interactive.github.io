@@ -1,0 +1,462 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Story - Altercation</title>
+    <!-- Fonts: Plus Jakarta Sans & Space Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+    <!-- Feather Icons for lightweight vectors -->
+    <script src="https://unpkg.com/feather-icons"></script>
+
+    <!--Style Sheets-->
+    <link rel="stylesheet" id="main" href="../styles/primary.css" />
+    <link rel="stylesheet" id="nav" href="../styles/elements/navbar.css" />
+</head>
+<body>
+	<header class="site-header">
+		<div>
+			<nav>
+				<ul>
+					<div class="nav-left">
+						<div class="logo-container">
+							<a href="../">
+								<img
+									src="../images/altercation.png"
+									alt=""
+									id="nav-logo-1"
+								/>
+							</a>
+						</div>
+					</div>
+					<div class="nav-right">
+						<li>
+							<a href="../story/">WHO WE ARE</a>
+							<ul class="dropdown">
+								<li><a></a></li>
+								<li><a href="../story/">Our Story</a></li>
+								<li><a href="../team/">The Team</a></li>
+								<li><a href="../blog/">Blog</a></li>
+							</ul>
+						</li>
+						<!-- --
+						<li>
+							<a href="./what-we-do/">WHAT WE DO</a>
+							<ul class="dropdown">
+								<li><a></a></li>
+								<li><a href="./what-we-do/#services">Services</a></li>
+								<li><a href="./what-we-do/#projects">Projects</a></li>
+							</ul>
+						</li>
+
+						<li>
+							<a href="./productions/">PRODUCTIONS</a>
+							<ul class="dropdown">
+								<li><a></a></li>
+								<li><a href="./productions/film-and-tv/">Film & TV</a></li>
+								<li><a href="./productions/">Music</a></li>
+								<li><a href="./productions/">Live Events</a></li>
+								<li><a href="./productions/games">Games</a></li>
+								<li><a href="./productions/books-and-print">Books & Print</a></li>
+							</ul>
+						</li>
+						-->
+						<li>
+							<a href="../careers/">CAREERS</a>
+							<ul class="dropdown">
+								<li><a></a></li>
+								<li><a href="../careers/">Open Roles</a></li>
+								<li><a href="../careers/">Internships</a></li>
+							</ul>
+						</li>
+						<!-- Mobile Menu Button -->
+		                <button class="mobile-toggle" id="menuToggle" aria-label="Toggle Navigation">
+		                    <i data-feather="menu"></i>
+		                </button>
+					</div>
+				</ul>
+			</nav>
+		</div>
+
+        <!-- Mobile Dropdown -->
+        <div class="mobile-menu" id="mobileMenu">
+            <ul>
+                <li><a href="#work" onclick="closeMobileMenu()">Works</a></li>
+                <li><a href="#capabilities" onclick="closeMobileMenu()">Capabilities</a></li>
+                <li><a href="#journal" onclick="closeMobileMenu()">Journal</a></li>
+                <li><a href="#ethos" onclick="closeMobileMenu()">Ethos</a></li>
+                <li><a href="mailto:hello@fiftypoints.com" style="color: #ffffff;">hello@fiftypoints.com</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <section class="hero-section">
+        <div class="carousel-container" id="carousel">
+
+            <!-- Slide 1 -->
+            <div class="carousel-slide active" data-slide="0">
+                <img src="../images/sectorfall_library_hero.png" alt="Sectorfall" class="slide-image">
+                <div class="slide-overlay"></div>
+                <div class="slide-content-bar">
+                    <div class="slide-content-inner">
+                        <div class="slide-info">
+                            <span class="slide-category"></span>
+                            <h1 class="slide-title">Our Story</h1>
+                            <p class="slide-desc">Our complete story, from childhood dream to actually doing stuff...</p>
+                        </div>
+                        <!--<a href="#work" onclick="openModal('Sectorfall', 'Video Game', 'https://images.unsplash.com/photo-1579783902614-a3fb3927b675?q=80&w=1200&auto=format&fit=crop', 'A sci-fi grand strategy game that allows players to change the course of galactic history...')" class="slide-link">
+                            <span>View Case Study</span>
+                            <i data-feather="arrow-up-right" style="width:14px; height:14px;"></i>
+                        </a>-->
+                    </div>
+                </div>
+            </div>
+            <!--
+            <div class="carousel-slide active" data-slide="1">
+                <img src="./images/WFE4.png" alt="Sectorfall" class="slide-image">
+                <div class="slide-overlay"></div>
+                <div class="slide-content-bar">
+                    <div class="slide-content-inner">
+                        <div class="slide-info">
+                            <span class="slide-category">Animated Series • 2024</span>
+                            <h1 class="slide-title">Warfront</h1>
+                            <p class="slide-desc">A serialised animated series about the brutal conflict between nations, set fifty years in the future.</p>
+                        </div>
+                        <a href="#work" onclick="openModal('Sectorfall', 'Video Game', 'https://images.unsplash.com/photo-1579783902614-a3fb3927b675?q=80&w=1200&auto=format&fit=crop', 'A sci-fi grand strategy game that allows players to change the course of galactic history...')" class="slide-link">
+                            <span>View Case Study</span>
+                            <i data-feather="arrow-up-right" style="width:14px; height:14px;"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+
+            <div class="carousel-slide active" data-slide="2">
+                <img src="./images/TBS2E7.png" alt="Sectorfall" class="slide-image">
+                <div class="slide-overlay"></div>
+                <div class="slide-content-bar">
+                    <div class="slide-content-inner">
+                        <div class="slide-info">
+                            <span class="slide-category">Animated Series • 2022</span>
+                            <h1 class="slide-title">The Battle</h1>
+                            <p class="slide-desc">A serialised animated series set in the fictional land of Toyopia, featuring large conflicts between the army men and the Lego forces.</p>
+                        </div>
+                        <a href="#work" onclick="openModal('Sectorfall', 'Video Game', 'https://images.unsplash.com/photo-1579783902614-a3fb3927b675?q=80&w=1200&auto=format&fit=crop', 'A sci-fi grand strategy game that allows players to change the course of galactic history...')" class="slide-link">
+                            <span>View Case Study</span>
+                            <i data-feather="arrow-up-right" style="width:14px; height:14px;"></i>
+                        </a>
+                    </div>
+                </div>
+            </div>
+            -->
+
+            <!-- Controls
+            <div class="carousel-controls">
+                <button class="ctrl-btn" id="prevSlide" aria-label="Previous Slide">
+                    <i data-feather="chevron-left" style="width:18px; height:18px;"></i>
+                </button>
+                <span id="slideCounter">01 / 03</span>
+                <button class="ctrl-btn" id="nextSlide" aria-label="Next Slide">
+                    <i data-feather="chevron-right" style="width:18px; height:18px;"></i>
+                </button>
+            </div>
+            -->
+
+        </div>
+    </section>
+
+    <section id="work" class="section-padding">
+        <div class="container">
+
+            <p>it is a REALLY long story, so blah blah released Bernard the Bunny in 2024, blah blah 2 years of pre-production, Sectorfall begins development in 2026, early access is coming in 2027.
+            <br><br>See our <a href="../team/" style="text-decoration: underline;">team</a> and our <a href="../blog/" style="text-decoration: underline;">blog</a> for updates on our stuff.
+            <br><br>See our itch.io pages for our games below.</p>
+            <div class="block"></div>
+
+            <!-- Portfolio Grid -->
+            <div class="portfolio-grid">
+
+                <!-- Project 1 -->
+                <div class="portfolio-card col-span-8" data-category="film" onclick="redirect('https://altercationinteractive.itch.io/sectorfall')">
+                    <div class="card-image-wrap aspect-wide">
+                        <img src="../images/sectorfall_library_hero.png" alt="Prism Audio Study" class="card-img">
+                    </div>
+                    <div class="card-meta">
+                        <div>
+                            <h3 class="card-title">Sectorfall</h3>
+                            <span class="card-subtitle">Video Game • 2027</span>
+                        </div>
+                        <span class="card-action">itch.io ↗</span>
+                    </div>
+                </div>
+
+                <!-- Project 2 -->
+                <div class="portfolio-card col-span-4" data-category="identity" onclick="redirect('https://altercationinteractive.itch.io/bernard-the-bunny')">
+                    <div class="card-image-wrap aspect-tall">
+                        <img src="../images/btb.png" alt="Velox Craft" class="card-img">
+                    </div>
+                    <div class="card-meta">
+                        <div>
+                            <h3 class="card-title">Bernard the Bunny</h3>
+                            <span class="card-subtitle">Video Game • 2024</span>
+                        </div>
+                        <span class="card-action">itch.io ↗</span>
+                    </div>
+                </div>
+
+                <!--
+                <div class="portfolio-card col-span-4" data-category="identity" onclick="openModal('Velox Craft House', 'Brand Identity', 'https://images.unsplash.com/photo-1558442074-3c19857bc1dc?q=80&w=800&auto=format&fit=crop', 'Visual branding and spatial typography for an artisan design house.')">
+                    <div class="card-image-wrap aspect-tall">
+                        <img src="./images/TBS2E7.png" alt="Velox Craft" class="card-img">
+                    </div>
+                    <div class="card-meta">
+                        <div>
+                            <h3 class="card-title">The Battle</h3>
+                            <span class="card-subtitle">Animated Series • 2022-2026</span>
+                        </div>
+                        <span class="card-action">Read ↗</span>
+                    </div>
+                </div>
+
+                <div class="portfolio-card col-span-8" data-category="film" onclick="openModal('Aeon Motion Framework', 'Film & Motion', 'https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?q=80&w=1200&auto=format&fit=crop', '3D generative visual identity designed for modern streaming audio platforms.')">
+                    <div class="card-image-wrap aspect-wide">
+                        <img src="./images/WFE4.png" alt="Aeon Motion" class="card-img">
+                    </div>
+                    <div class="card-meta">
+                        <div>
+                            <h3 class="card-title">Warfront</h3>
+                            <span class="card-subtitle">Animated Series • 2022-2024</span>
+                        </div>
+                        <span class="card-action">Read ↗</span>
+                    </div>
+                </div>
+                -->
+
+
+            </div>
+        </div>
+    </section>
+    <!-- --
+    <section id="capabilities" class="section-padding bg-subtle">
+        <div class="container">
+            <div class="section-header">
+                <div>
+                    <span class="section-tag">Disciplines</span>
+                    <h2 class="section-title">Creative Industries</h2>
+                </div>
+            </div>
+
+            <div class="services-grid">
+
+                <div class="service-card">
+                    <div>
+                        <span class="service-num">01 / SCREEN</span>
+                        <h3 class="service-title">Film & Television</h3>
+                        <p class="service-desc">Artisitc, animated & live action television and film productions.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div>
+                        <span class="service-num">02 / SOUND</span>
+                        <h3 class="service-title">Music & Audio</h3>
+                        <p class="service-desc">Exquisite sound design of both diagetic and non-diagetic audio for all mediums.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div>
+                        <span class="service-num">03 / PAGE</span>
+                        <h3 class="service-title">Books & Print</h3>
+                        <p class="service-desc">Companion and expansion releases for our wide catelogue of interconnected universes.</p>
+                    </div>
+                </div>
+
+                <div class="service-card">
+                    <div>
+                        <span class="service-num">04 / INTERACTIVE</span>
+                        <h3 class="service-title">Games & Live Events</h3>
+                        <p class="service-desc">Intricately crafted interactive experiences & performances across the digital and real worlds.</p>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+    -->
+
+    <footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <div>
+                	<img src="../images/altercation.png" style="max-height: 8rem;">
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="../story/">About Us</a></li>
+                        <li><a href="../productions/">Productions</a></li>
+                        <li><a href="../blog/">Blog</a></li>
+
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Enquire</h4>
+                    <ul class="footer-links">
+                    	<li><a href="">Careers ↗</a></li>
+                     	<li><a href="">Services ↗</a></li>
+                        <li><a href="">Press ↗</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy ↗</a></li>
+                        <li><a href="#">Terms of Use ↗</a></li>
+                        <li><a href="#">Contact ↗</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Altercation Interactive. All rights reserved.</p>
+                <p></p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Modal Element -->
+    <div class="modal-overlay" id="projectModal">
+        <div class="modal-box">
+            <button class="modal-close" onclick="closeModal()">
+                <i data-feather="x"></i>
+            </button>
+            <span class="modal-cat" id="modalCat">Category</span>
+            <h3 class="modal-title" id="modalTitle">Title</h3>
+            <img src="" alt="" class="modal-img" id="modalImg">
+            <p class="modal-desc" id="modalDesc">Description goes here.</p>
+            <button class="modal-btn" onclick="closeModal()">Close Window</button>
+        </div>
+    </div>
+
+
+    <script>
+        // Initialize Feather icons
+        feather.replace();
+
+        // Mobile Menu toggle logic
+        const menuToggle = document.getElementById('menuToggle');
+        const mobileMenu = document.getElementById('mobileMenu');
+
+        menuToggle.addEventListener('click', () => {
+            mobileMenu.classList.toggle('open');
+        });
+
+        function closeMobileMenu() {
+            mobileMenu.classList.remove('open');
+        }
+
+        // Hero Carousel Functionality
+        let currentSlide = 0;
+        const slides = document.querySelectorAll('.carousel-slide');
+        const slideCounter = document.getElementById('slide-counter') || document.getElementById('slideCounter');
+        const totalSlides = slides.length;
+        let slideTimer;
+
+        function updateSlide(index) {
+            slides.forEach((slide, i) => {
+                slide.classList.toggle('active', i === index);
+            });
+            if (slideCounter) {
+                slideCounter.textContent = `0${index + 1} / 0${totalSlides}`;
+            }
+            currentSlide = index;
+        }
+
+        function nextSlide() {
+            updateSlide((currentSlide + 1) % totalSlides);
+        }
+
+        function prevSlide() {
+            updateSlide((currentSlide - 1 + totalSlides) % totalSlides);
+        }
+
+        function startAutoSlide() {
+            slideTimer = setInterval(nextSlide, 5000);
+        }
+
+        document.getElementById('nextSlide').addEventListener('click', () => {
+            nextSlide();
+            clearInterval(slideTimer);
+            startAutoSlide();
+        });
+
+        document.getElementById('prevSlide').addEventListener('click', () => {
+            prevSlide();
+            clearInterval(slideTimer);
+            startAutoSlide();
+        });
+
+        startAutoSlide();
+
+        // Portfolio Filtering Logic
+        const filterBtns = document.querySelectorAll('.filter-btn');
+        const portfolioCards = document.querySelectorAll('.portfolio-card');
+
+        filterBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                filterBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                const filter = btn.getAttribute('data-filter');
+
+                portfolioCards.forEach(card => {
+                    const cat = card.getAttribute('data-category');
+                    if (filter === 'all' || filter === cat) {
+                        card.style.display = 'flex';
+                    } else {
+                        card.style.display = 'none';
+                    }
+                });
+            });
+        });
+
+        function redirect(url) {
+        	window.location.href = `${url}`;
+        }
+
+        // Project Modal Logic
+        const modal = document.getElementById('projectModal');
+        const modalTitle = document.getElementById('modalTitle');
+        const modalCat = document.getElementById('modalCat');
+        const modalImg = document.getElementById('modalImg');
+        const modalDesc = document.getElementById('modalDesc');
+
+        function openModal(title, category, img, desc) {
+            modalTitle.textContent = title;
+            modalCat.textContent = category;
+            modalImg.src = img;
+            modalDesc.textContent = desc;
+            modal.classList.add('open');
+        }
+
+        function closeModal() {
+            modal.classList.remove('open');
+        }
+
+        // Close modal when clicking outside
+        modal.addEventListener('click', (e) => {
+            if (e.target === modal) {
+                closeModal();
+            }
+        });
+    </script>
+    <script id="navscript" src="../styles/elements/navbar.js"></script>
+</body>
+</html>

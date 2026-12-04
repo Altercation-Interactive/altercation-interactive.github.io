@@ -1,0 +1,46 @@
+.prod-card {
+	background: var(--bg-paper);
+	padding: 2.5rem;
+	display: flex;
+	flex-direction: row; /* changed from column */
+	align-items: center;
+	justify-content: space-between;
+	gap: 1.5rem;
+	text-decoration: none;
+	color: inherit;
+	transition: background 0.25s ease;
+}
+
+.prod-card:hover {
+	background: var(--bg-paper-dark);
+}
+
+.prod-card h3 {
+	font-family: var(--font-sans);
+	font-size: 1.3rem;
+	color: var(--text-ink);
+	margin: 0;
+	line-height: 1.25;
+}
+
+.prod-card img {
+	width: 40%;
+	height: auto;
+	flex-shrink: 0;
+	display: block;
+}
+
+.prod-card-text {
+	display: flex;
+	flex-direction: column;
+	gap: 0.5rem;
+}
+
+.prod-card-meta {
+	font-family: var(--font-sans);
+	font-size: 0.75rem;
+	color: var(--text-muted);
+	margin-top: auto;
+	padding-top: 1rem;
+	border-top: 1px solid var(--border-line);
+}

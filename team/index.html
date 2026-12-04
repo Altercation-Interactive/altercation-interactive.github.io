@@ -1,0 +1,380 @@
+<!doctype html>
+<html>
+	<head>
+		<link rel="stylesheet" id="main" href="../styles/primary.css" />
+	    <link rel="stylesheet" id="nav" href="../styles/elements/navbar.css" />
+		<link rel="stylesheet" id="main" href="../styles/main-styles.css" />
+		<link rel="stylesheet" id="legacy" href="../styles/elements/main-section.css" />
+		<link rel="stylesheet" id="more-card-styles" href="../styles/elements/extra-card-styles.css"/>
+		<title>Team | Altercation</title>
+	</head>
+	<body>
+		<header class="site-header">
+			<div>
+				<nav>
+					<ul>
+						<div class="nav-left">
+							<div class="logo-container">
+								<a href="../">
+									<img
+										src="../images/altercation.png"
+										alt=""
+										id="nav-logo-1"
+									/>
+								</a>
+							</div>
+						</div>
+						<div class="nav-right">
+							<li>
+								<a href="./story/">WHO WE ARE</a>
+								<ul class="dropdown">
+									<li><a></a></li>
+									<li><a href="../story/">Our Story</a></li>
+									<li><a href="../team/">The Team</a></li>
+									<li><a href="../blog/">Blog</a></li>
+								</ul>
+							</li>
+							<!-- --
+							<li>
+								<a href="./what-we-do/">WHAT WE DO</a>
+								<ul class="dropdown">
+									<li><a></a></li>
+									<li><a href="./what-we-do/#services">Services</a></li>
+									<li><a href="./what-we-do/#projects">Projects</a></li>
+								</ul>
+							</li>
+
+							<li>
+								<a href="./productions/">PRODUCTIONS</a>
+								<ul class="dropdown">
+									<li><a></a></li>
+									<li><a href="./productions/film-and-tv/">Film & TV</a></li>
+									<li><a href="./productions/">Music</a></li>
+									<li><a href="./productions/">Live Events</a></li>
+									<li><a href="./productions/games">Games</a></li>
+									<li><a href="./productions/books-and-print">Books & Print</a></li>
+								</ul>
+							</li>
+							-->
+							<li>
+								<a href="./careers/">CAREERS</a>
+								<ul class="dropdown">
+									<li><a></a></li>
+									<li><a href="../careers/">Open Roles</a></li>
+									<li><a href="../careers/">Internships</a></li>
+								</ul>
+							</li>
+							<!-- Mobile Menu Button -->
+			                <button class="mobile-toggle" id="menuToggle" aria-label="Toggle Navigation">
+			                    <i data-feather="menu"></i>
+			                </button>
+						</div>
+					</ul>
+				</nav>
+			</div>
+
+	        <!-- Mobile Dropdown -->
+	        <div class="mobile-menu" id="mobileMenu">
+	            <ul>
+	                <li><a href="#work" onclick="closeMobileMenu()">Works</a></li>
+	                <li><a href="#capabilities" onclick="closeMobileMenu()">Capabilities</a></li>
+	                <li><a href="#journal" onclick="closeMobileMenu()">Journal</a></li>
+	                <li><a href="#ethos" onclick="closeMobileMenu()">Ethos</a></li>
+	                <li><a href="mailto:hello@fiftypoints.com" style="color: #ffffff;">hello@fiftypoints.com</a></li>
+	            </ul>
+	        </div>
+	    </header>
+
+		<section class="hero-section">
+	        <div class="carousel-container" id="carousel">
+
+	            <!-- Slide 1 -->
+	            <div class="carousel-slide active" data-slide="0">
+	                <img src="../images/sectorfall_library_hero.png" alt="Sectorfall" class="slide-image">
+	                <div class="slide-overlay"></div>
+	                <div class="slide-content-bar">
+	                    <div class="slide-content-inner">
+	                        <div class="slide-info">
+	                            <span class="slide-category"></span>
+	                            <h1 class="slide-title">Our Team</h1>
+	                            <p class="slide-desc">Meet our awesome team of talented writers, artists, programmers, testers, and composers!</p>
+	                        </div>
+	                        <!--<a href="#work" onclick="openModal('Sectorfall', 'Video Game', 'https://images.unsplash.com/photo-1579783902614-a3fb3927b675?q=80&w=1200&auto=format&fit=crop', 'A sci-fi grand strategy game that allows players to change the course of galactic history...')" class="slide-link">
+	                            <span>View Case Study</span>
+	                            <i data-feather="arrow-up-right" style="width:14px; height:14px;"></i>
+	                        </a>-->
+	                    </div>
+	                </div>
+	            </div>
+	            <!--
+	            <div class="carousel-slide active" data-slide="1">
+	                <img src="./images/WFE4.png" alt="Sectorfall" class="slide-image">
+	                <div class="slide-overlay"></div>
+	                <div class="slide-content-bar">
+	                    <div class="slide-content-inner">
+	                        <div class="slide-info">
+	                            <span class="slide-category">Animated Series • 2024</span>
+	                            <h1 class="slide-title">Warfront</h1>
+	                            <p class="slide-desc">A serialised animated series about the brutal conflict between nations, set fifty years in the future.</p>
+	                        </div>
+	                        <a href="#work" onclick="openModal('Sectorfall', 'Video Game', 'https://images.unsplash.com/photo-1579783902614-a3fb3927b675?q=80&w=1200&auto=format&fit=crop', 'A sci-fi grand strategy game that allows players to change the course of galactic history...')" class="slide-link">
+	                            <span>View Case Study</span>
+	                            <i data-feather="arrow-up-right" style="width:14px; height:14px;"></i>
+	                        </a>
+	                    </div>
+	                </div>
+	            </div>
+
+	            <div class="carousel-slide active" data-slide="2">
+	                <img src="./images/TBS2E7.png" alt="Sectorfall" class="slide-image">
+	                <div class="slide-overlay"></div>
+	                <div class="slide-content-bar">
+	                    <div class="slide-content-inner">
+	                        <div class="slide-info">
+	                            <span class="slide-category">Animated Series • 2022</span>
+	                            <h1 class="slide-title">The Battle</h1>
+	                            <p class="slide-desc">A serialised animated series set in the fictional land of Toyopia, featuring large conflicts between the army men and the Lego forces.</p>
+	                        </div>
+	                        <a href="#work" onclick="openModal('Sectorfall', 'Video Game', 'https://images.unsplash.com/photo-1579783902614-a3fb3927b675?q=80&w=1200&auto=format&fit=crop', 'A sci-fi grand strategy game that allows players to change the course of galactic history...')" class="slide-link">
+	                            <span>View Case Study</span>
+	                            <i data-feather="arrow-up-right" style="width:14px; height:14px;"></i>
+	                        </a>
+	                    </div>
+	                </div>
+	            </div>
+	            -->
+
+	            <!-- Controls
+	            <div class="carousel-controls">
+	                <button class="ctrl-btn" id="prevSlide" aria-label="Previous Slide">
+	                    <i data-feather="chevron-left" style="width:18px; height:18px;"></i>
+	                </button>
+	                <span id="slideCounter">01 / 03</span>
+	                <button class="ctrl-btn" id="nextSlide" aria-label="Next Slide">
+	                    <i data-feather="chevron-right" style="width:18px; height:18px;"></i>
+	                </button>
+	            </div>
+	            -->
+
+	        </div>
+	    </section>
+
+		<main>
+			<section>
+				<div class="barrier"></div>
+			</section>
+
+			<section class="productions">
+				<h2>Team Members</h2>
+				<div class="prod-grid">
+					<a class="prod-card">
+						<div class="prod-card-text">
+							<h3>Bodhi Reimer</h3>
+							<span class="prod-card-meta">Studio Director, Altercation Interactive</span>
+						</div>
+						<img src="./content/images/placeholder.webp" alt="">
+					</a>
+
+					<a class="prod-card">
+						<div class="prod-card-text">
+							<h3>Oliver Horan</h3>
+							<span class="prod-card-meta">Department Director, Art & Visuals</span>
+						</div>
+						<img src="../content/images/placeholder.webp" alt="">
+					</a>
+
+					<a class="prod-card">
+						<div class="prod-card-text">
+							<h3>Charlie Shmakov</h3>
+							<span class="prod-card-meta">Production Associate, Art & Visuals</span>
+						</div>
+						<img src="../content/images/placeholder.webp" alt="">
+					</a>
+
+					<a class="prod-card">
+						<div class="prod-card-text">
+							<h3>Riley Thorpe</h3>
+							<span class="prod-card-meta">Production Associate, Story & Narrative</span>
+						</div>
+						<img src="../content/images/placeholder.webp" alt="">
+					</a>
+
+					<a class="prod-card">
+						<div class="prod-card-text">
+							<h3>Lachlan Bellamy</h3>
+							<span class="prod-card-meta">Production Associate, Story & Narrative</span>
+						</div>
+						<img src="../content/images/placeholder.webp" alt="">
+					</a>
+
+					<a class="prod-card">
+						<div class="prod-card-text">
+							<h3>Justin Miorandi</h3>
+							<span class="prod-card-meta">Production Associate, Story & Narrative</span>
+						</div>
+						<img src="../content/images/placeholder.webp" alt="">
+					</a>
+
+					<a class="prod-card">
+						<div class="prod-card-text">
+							<h3>Connor Hannaford</h3>
+							<span class="prod-card-meta">Production Associate, Story & Narrative</span>
+						</div>
+						<img src="../content/images/placeholder.webp" alt="">
+					</a>
+
+					<a class="prod-card">
+						<div class="prod-card-text">
+							<h3>Hayden Northend</h3>
+							<span class="prod-card-meta">Production Associate, Programming</span>
+						</div>
+						<img src="../content/images/placeholder.webp" alt="">
+					</a>
+
+					<a class="prod-card">
+						<div class="prod-card-text">
+							<h3>Finn Schmidt</h3>
+							<span class="prod-card-meta">Production Associate, Programming / Sound & Music</span>
+						</div>
+						<img src="../content/images/placeholder.webp" alt="">
+					</a>
+
+					<a class="prod-card">
+						<div class="prod-card-text">
+							<h3>Xander Villanueva</h3>
+							<span class="prod-card-meta">Production Associate, Quality Assurance</span>
+						</div>
+						<img src="../content/images/placeholder.webp" alt="">
+					</a>
+
+					<a class="prod-card">
+						<div class="prod-card-text">
+							<h3>Declan Toovey</h3>
+							<span class="prod-card-meta">Production Associate, Quality Assurance</span>
+						</div>
+						<img src="../content/images/placeholder.webp" alt="">
+					</a>
+
+				</div>
+			</section>
+
+			<section class="productions">
+				<h2>Former Team Members</h2>
+				<div class="prod-grid">
+					<a class="prod-card">
+						<div class="prod-card-text">
+							<h3>Kaliah Walls</h3>
+							<span class="prod-card-meta">Production Associate, Sound & Music - Departed 2026</span>
+						</div>
+						<img src="../content/images/placeholder.webp" alt="">
+					</a>
+
+					<a class="prod-card">
+						<div class="prod-card-text">
+							<h3>William Sammon</h3>
+							<span class="prod-card-meta">Department Director, Books & Print - Departed 2026</span>
+						</div>
+						<img src="../content/images/placeholder.webp" alt="">
+					</a>
+
+					<a class="prod-card">
+						<div class="prod-card-text">
+							<h3>Jack Fontebasso</h3>
+							<span class="prod-card-meta">Production Associate, Sound & Music - Departed 2025</span>
+						</div>
+						<img src="../content/images/placeholder.webp" alt="">
+					</a>
+
+					<a class="prod-card">
+						<div class="prod-card-text">
+							<h3>Pheonix McKercher</h3>
+							<span class="prod-card-meta">Production Associate, Art & Visuals - Departed 2025</span>
+						</div>
+						<img src="../content/images/placeholder.webp" alt="">
+					</a>
+
+					<a class="prod-card">
+						<div class="prod-card-text">
+							<h3>Annika Hayward</h3>
+							<span class="prod-card-meta">Production Associate, Art & Visuals - Departed 2024</span>
+						</div>
+						<img src="../content/images/placeholder.webp" alt="">
+					</a>
+
+					<a class="prod-card">
+						<div class="prod-card-text">
+							<h3>Brayden Pacey</h3>
+							<span class="prod-card-meta">Production Associate, Story & Narrative - Departed 2024</span>
+						</div>
+						<img src="../content/images/placeholder.webp" alt="">
+					</a>
+				</div>
+			</section>
+
+			<section class="careers">
+				<div class="careers-inner">
+					<div>
+						<h2>Come work with us!</h2>
+						<p>We're always looking for people who are as passionate as we are. See what's open.</p>
+					</div>
+					<div style="display:flex; gap:1rem; flex-shrink:0;">
+						<a href="#" class="btn btn-dark">Open Roles</a>
+						<a href="#" class="btn btn-outline">Internships</a>
+					</div>
+				</div>
+			</section>
+
+		</main>
+
+	  	<footer class="site-footer">
+	        <div class="container">
+	            <div class="footer-grid">
+
+	                <div>
+	                	<img src="../images/altercation.png" style="max-height: 8rem;">
+	                </div>
+
+	                <div>
+	                    <h4 class="footer-title">Navigation</h4>
+	                    <ul class="footer-links">
+	                        <li><a href="">About Us</a></li>
+	                        <li><a href="">Productions</a></li>
+	                        <li><a href="./blog/">Blog</a></li>
+
+	                    </ul>
+	                </div>
+
+	                <div>
+	                    <h4 class="footer-title">Enquire</h4>
+	                    <ul class="footer-links">
+	                    	<li><a href="">Careers ↗</a></li>
+	                     	<li><a href="">Services ↗</a></li>
+	                        <li><a href="">Press ↗</a></li>
+	                    </ul>
+	                </div>
+
+	                <div>
+	                    <h4 class="footer-title">Legal</h4>
+	                    <ul class="footer-links">
+	                        <li><a href="#">Privacy ↗</a></li>
+	                        <li><a href="#">Terms of Use ↗</a></li>
+	                        <li><a href="#">Contact ↗</a></li>
+	                    </ul>
+	                </div>
+
+	            </div>
+
+	            <div class="footer-bottom">
+	                <p>&copy; 2026 Altercation Interactive. All rights reserved.</p>
+	                <p></p>
+	            </div>
+	        </div>
+	    </footer>
+	</body>
+
+	<script src="../styles/elements/navbar.js" id="navbar-script"></script>
+
+	<script id="year">
+		document.getElementById("year").textContent = new Date().getFullYear();
+	</script>
+</html>

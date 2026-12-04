@@ -1,0 +1,194 @@
+<!doctype html>
+<html>
+	<head>
+		<link rel="stylesheet" id="main" href="../styles/primary.css" />
+		<link rel="stylesheet" id="main" href="../styles/elements/navbar.css" />
+		<link rel="stylesheet" id="blog" href="../styles/special/blog.css" !important/>
+		<title>Blog - Altercation</title>
+	</head>
+	<body>
+		<header class="site-header">
+			<div>
+				<nav>
+					<ul>
+						<div class="nav-left">
+							<div class="logo-container">
+								<a href="../">
+									<img
+										src="../images/altercation.png"
+										alt=""
+										id="nav-logo-1"
+									/>
+								</a>
+							</div>
+						</div>
+						<div class="nav-right">
+							<li>
+								<a href="./story/">WHO WE ARE</a>
+								<ul class="dropdown">
+									<li><a></a></li>
+									<li><a href="../story/">Our Story</a></li>
+									<li><a href="../team/">The Team</a></li>
+									<li><a href="../blog/">Blog</a></li>
+								</ul>
+							</li>
+							<!-- --
+							<li>
+								<a href="./what-we-do/">WHAT WE DO</a>
+								<ul class="dropdown">
+									<li><a></a></li>
+									<li><a href="./what-we-do/#services">Services</a></li>
+									<li><a href="./what-we-do/#projects">Projects</a></li>
+								</ul>
+							</li>
+
+							<li>
+								<a href="./productions/">PRODUCTIONS</a>
+								<ul class="dropdown">
+									<li><a></a></li>
+									<li><a href="./productions/film-and-tv/">Film & TV</a></li>
+									<li><a href="./productions/">Music</a></li>
+									<li><a href="./productions/">Live Events</a></li>
+									<li><a href="./productions/games">Games</a></li>
+									<li><a href="./productions/books-and-print">Books & Print</a></li>
+								</ul>
+							</li>
+							-->
+							<li>
+								<a href="./careers/">CAREERS</a>
+								<ul class="dropdown">
+									<li><a></a></li>
+									<li><a href="../careers/">Open Roles</a></li>
+									<li><a href="../careers/">Internships</a></li>
+								</ul>
+							</li>
+							<!-- Mobile Menu Button -->
+			                <button class="mobile-toggle" id="menuToggle" aria-label="Toggle Navigation">
+			                    <i data-feather="menu"></i>
+			                </button>
+						</div>
+					</ul>
+				</nav>
+			</div>
+
+	        <!-- Mobile Dropdown -->
+	        <div class="mobile-menu" id="mobileMenu">
+	            <ul>
+	                <li><a href="#work" onclick="closeMobileMenu()">Works</a></li>
+	                <li><a href="#capabilities" onclick="closeMobileMenu()">Capabilities</a></li>
+	                <li><a href="#journal" onclick="closeMobileMenu()">Journal</a></li>
+	                <li><a href="#ethos" onclick="closeMobileMenu()">Ethos</a></li>
+	                <li><a href="mailto:hello@fiftypoints.com" style="color: #ffffff;">hello@fiftypoints.com</a></li>
+	            </ul>
+	        </div>
+	    </header>
+
+		<main>
+			<section class="blog">
+				<div class="block"></div>
+				<div class="blog-post-content" id="blog-content"></div>
+				<div class="block"></div>
+			</section>
+		</main>
+
+		<footer class="site-footer">
+        <div class="container">
+            <div class="footer-grid">
+
+                <div>
+                	<img src="../images/altercation.png" style="max-height: 8rem;">
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Navigation</h4>
+                    <ul class="footer-links">
+                        <li><a href="#work">About Us</a></li>
+                        <li><a href="#capabilities">Productions</a></li>
+                        <li><a href="#journal">Blog</a></li>
+
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Enquire</h4>
+                    <ul class="footer-links">
+                    	<li><a href="#ethos">Careers ↗</a></li>
+                     	<li><a href="#ethos">Services ↗</a></li>
+                        <li><a href="#">Press ↗</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h4 class="footer-title">Legal</h4>
+                    <ul class="footer-links">
+                        <li><a href="#">Privacy ↗</a></li>
+                        <li><a href="#">Terms of Use ↗</a></li>
+                        <li><a href="#">Contact ↗</a></li>
+                    </ul>
+                </div>
+
+            </div>
+
+            <div class="footer-bottom">
+                <p>&copy; 2026 Altercation Interactive. All rights reserved.</p>
+                <p></p>
+            </div>
+        </div>
+    </footer>
+
+	</body>
+
+	<script src="../styles/elements/navbar.js" id="navbar-script"></script>
+	<script src="./js/blog-rendering.js" id="blog-renderer"></script>
+	<script>
+		async function main() {
+			// 1. Load the post index (array of date-named slugs, e.g. ["2025-03-01","2026-05-17"])
+			let index = [];
+			try {
+				const idxRes = await fetch("./posts/index.json");
+				const raw = await idxRes.json();
+				// Normalise: strip any accidental .md extensions
+				index = raw.map(function(s) { return s.replace(/\.md$/i, "").trim(); });
+				// Ensure chronological order
+				index.sort();
+			} catch (e) {
+				console.warn("Could not load posts/index.json", e);
+			}
+
+			// 2. Determine current post
+			const params = new URLSearchParams(window.location.search);
+			const rawParam = params.get("post");
+			const requested = rawParam ? rawParam.replace(/\.md$/i, "").trim() : null;
+			const postName = (requested && index.includes(requested))
+				? requested
+				: index[index.length - 1];
+
+			console.log("[blog] index:", index);
+			console.log("[blog] requested:", requested, "showing:", postName);
+
+			// 3. Fetch & render the post
+			const response = await fetch("./posts/" + postName + ".md");
+			const md = await response.text();
+			const { html, metaHtml, meta } = MD.parse(md);
+			document.getElementById("blog-content").innerHTML =
+				"<article class=\"post\">" + metaHtml + html + "</article>";
+
+			// 4. Render prev / next navigation
+			const currentIdx = index.indexOf(postName);
+			const prevPost = currentIdx > 0 ? index[currentIdx - 1] : null;
+			const nextPost = currentIdx < index.length - 1 ? index[currentIdx + 1] : null;
+
+			console.log("[blog] idx:", currentIdx, "prev:", prevPost, "next:", nextPost);
+
+			const nav = MD.renderPostNav({ prevPost, nextPost });
+			document.getElementById("blog-content").innerHTML += nav;
+		}
+
+		main();
+	</script>
+
+	<script id="year">
+		document.getElementById("year").textContent = new Date().getFullYear();
+	</script>
+	<script id="navscript" src="../styles/elements/navbar.js"></script>
+</html>
